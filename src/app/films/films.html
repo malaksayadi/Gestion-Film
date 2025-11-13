@@ -1,0 +1,21 @@
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Director</th>
+            <th>Year</th>
+        </tr>
+    </thead>
+    <tbody>
+    @for(film of TFilms;track film.id){
+    <tr>
+        <td>{{film.id}}</td>
+        <td>{{film.title}}</td>
+        <td>{{film.director}}</td>
+        <td>{{film.year}}</td>
+        <td><button class="btn btn-danger" (click)="supprimer(film.id)">Supprimer</button> | <button class="btn btn-warning" (click)="modifier(film)">Modifier</button></td>
+    </tr>
+}
+    </tbody>
+</table>

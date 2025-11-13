@@ -1,0 +1,19 @@
+<div class="container mt-4">
+    <h2>Ajouter un Nouveau Film</h2>
+    <form (ngSubmit)="creer()">
+        <div class="mb-3">
+        <label for="titre" class="form-label">Titre:</label>
+        <input type="text" class="form-control" id="titre" [(ngModel)]="film.title" name="titre" required />
+        </div>
+        <div class="mb-3">
+        <label for="realisateur" class="form-label">Réalisateur:</label>
+        <input type="text" class="form-control" id="realisateur" [(ngModel)]="film.director" name="realisateur" required />
+        </div>
+        <div class="mb-3">
+        <label for="annee" class="form-label">Année de Sortie:</label>
+        <input type="number" class="form-control" id="annee" [(ngModel)]="film.year" name="annee" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Ajouter le Film</button>
+        <button (click)="cancel()" class="btn btn-secondary ms-2">Annuler</button>
+    </form>
+</div>
