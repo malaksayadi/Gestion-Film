@@ -1,59 +1,151 @@
-# GestionFilm
+# 🎬 Gestion Film - Application Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.3.
+Application web de gestion de films développée avec Angular.
 
-## Development server
+## 📋 Description
 
-To start a local development server, run:
+Cette application permet de gérer une bibliothèque de films avec des fonctionnalités complètes incluant l'ajout, la modification, la suppression et la consultation de films. Le projet utilise Angular avec TypeScript pour offrir une interface utilisateur moderne et réactive.
 
+## 🚀 Technologies utilisées
+
+- **Angular** 20.3.3 - Framework frontend
+- **TypeScript** - Langage de programmation
+- **HTML/CSS** - Structure et styles
+- **Angular CLI** - Outil de développement
+- **Services Angular** - Gestion de la logique métier
+- **Karma** - Framework de tests unitaires
+
+## 📦 Fonctionnalités
+
+- ✅ Ajouter un nouveau film
+- ✅ Afficher la liste des films
+- ✅ Modifier les informations d'un film
+- ✅ Supprimer un film
+- ✅ Authentification utilisateur (login)
+- ✅ Interface utilisateur responsive
+
+## 🛠️ Installation et Configuration
+
+### Prérequis
+
+- Node.js (version 18 ou supérieure)
+- npm (Node Package Manager)
+- Angular CLI 20.3.3
+
+### Installation de Angular CLI
+```bash
+npm install -g @angular/cli@20.3.3
+```
+
+### Étapes d'installation
+
+1. Cloner le repository
+```bash
+git clone https://github.com/malaksayadi/GestionFilm.git
+cd GestionFilm
+```
+
+2. Installer les dépendances
+```bash
+npm install
+```
+
+3. Lancer le serveur de développement
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+4. Accéder à l'application
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+L'application se rechargera automatiquement lors de toute modification du code source.
 
+## 📁 Structure du projet
+```
+GestionFilm/
+├── src/
+│   ├── app/
+│   │   ├── add/add-film/        # Composant d'ajout de film
+│   │   ├── films/               # Composant liste des films
+│   │   ├── login/               # Composant authentification
+│   │   ├── model/               # Modèles de données
+│   │   ├── service/             # Services Angular
+│   │   │   ├── auth.service.ts
+│   │   │   └── film-service.ts
+│   │   ├── app.component.ts     # Composant principal
+│   │   ├── app.config.ts        # Configuration
+│   │   └── app.routes.ts        # Routes de l'application
+│   ├── index.html               # Page HTML principale
+│   ├── main.ts                  # Point d'entrée
+│   └── styles.css               # Styles globaux
+├── public/
+│   └── favicon.ico
+├── angular.json                 # Configuration Angular
+├── package.json                 # Dépendances npm
+├── tsconfig.json                # Configuration TypeScript
+└── README.md
+```
+
+## 🔧 Commandes utiles
+
+### Générer un nouveau composant
+```bash
+ng generate component nom-composant
+```
+
+### Générer un nouveau service
+```bash
+ng generate service nom-service
+```
+
+### Voir toutes les options de génération
 ```bash
 ng generate --help
 ```
 
-## Building
-
-To build the project run:
-
+### Build de production
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Les fichiers optimisés seront générés dans le dossier `dist/`.
 
-## Running unit tests
+## 🧪 Tests
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
+### Tests unitaires
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+Les tests sont exécutés avec Karma.
 
-For end-to-end (e2e) testing, run:
-
+### Tests end-to-end
 ```bash
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 🌐 Routes de l'application
 
-## Additional Resources
+- `/` - Page d'accueil
+- `/films` - Liste des films
+- `/add-film` - Ajouter un nouveau film
+- `/login` - Authentification
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 👥 Auteur
+
+- **Malak Sayadi** - [malaksayadi](https://github.com/malaksayadi)
+
+## 📧 Contact
+
+Pour toute question, n'hésitez pas à me contacter via GitHub.
+
+## 📚 Ressources supplémentaires
+
+- [Documentation Angular](https://angular.dev)
+- [Angular CLI Command Reference](https://angular.dev/cli)
+
+---
+
+⭐ N'hésitez pas à mettre une étoile si ce projet vous a été utile !
